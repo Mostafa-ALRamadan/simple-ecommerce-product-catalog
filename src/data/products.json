@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 99.99,
+    "image": "/images/headphones.jpg",
+    "description": "High-quality wireless headphones with noise cancellation."
+  },
+  {
+    "id": 2,
+    "name": "Smartwatch",
+    "price": 199.99,
+    "image": "/images/smartwatch.avif",
+    "description": "Stay connected with this stylish and functional smartwatch."
+  },
+  {
+    "id": 3,
+    "name": "Portable Speaker",
+    "price": 49.99,
+    "image": "/images/speaker.png",
+    "description": "Compact and powerful portable speaker for music on the go."
+  },
+  {
+    "id": 4,
+    "name": "Laptop Backpack",
+    "price": 79.99,
+    "image": "/images/backpack.webp",
+    "description": "Durable and spacious backpack for your laptop and essentials."
+  },
+  {
+    "id": 5,
+    "name": "Coffee Maker",
+    "price": 129.99,
+    "image": "/images/coffee-maker.jpg",
+    "description": "Brew the perfect cup of coffee every morning with this advanced coffee maker."
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "price": 69.99,
+    "image": "/images/gaming-mouse.jpg",
+    "description": "Ergonomic gaming mouse with customizable RGB lighting."
+  }
+]
